@@ -1,0 +1,13 @@
+name: Diag pnp action
+on:
+  pull_request_target:
+    branches:
+      - "diag-prt-base"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate
+        uses: pnp/pnp-sample-validation@main
+        with:
+          gh-token: ${{ secrets.GITHUB_TOKEN }}

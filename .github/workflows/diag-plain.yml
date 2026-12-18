@@ -1,0 +1,10 @@
+name: Diag plain
+on:
+  pull_request_target:
+    branches:
+      - "diag-prt-base"
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo plain pull_request_target works
